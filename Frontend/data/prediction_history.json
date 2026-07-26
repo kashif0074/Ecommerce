@@ -1,0 +1,895 @@
+[
+  {
+    "createdAt": "2026-04-27T17:29:57.546Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1000",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 0,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0
+    }
+  },
+  {
+    "createdAt": "2026-04-27T17:30:11.783Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1500",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 0,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0
+    }
+  },
+  {
+    "createdAt": "2026-04-27T17:31:33.536Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1500",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 538.54,
+      "salesPotentialCategory": "Low-Medium Potential",
+      "salesPotentialScore": 25.19
+    }
+  },
+  {
+    "createdAt": "2026-04-27T17:32:00.922Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 167.94,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 3.8
+    }
+  },
+  {
+    "createdAt": "2026-05-10T14:06:52.991Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Jean",
+      "category": "Jeans",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1000",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 438.55,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 19.15
+    }
+  },
+  {
+    "createdAt": "2026-05-10T14:07:24.769Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "classic straight-leg",
+      "category": "Jeans",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 0,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0
+    }
+  },
+  {
+    "createdAt": "2026-05-10T14:07:46.220Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "classic straight-leg",
+      "category": "Jeans",
+      "month": "Feb",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 162.41,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 3.59
+    }
+  },
+  {
+    "createdAt": "2026-05-10T14:58:16.597Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Regular Fit Blue Denim Jeans - Men",
+      "category": "Jeans",
+      "month": "Jun",
+      "city": "Rawalpindi",
+      "price": "2800",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 0,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:03:45.318Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Regular Fit Blue Denim Jeans - Men",
+      "category": "Jeans",
+      "month": "Jun",
+      "city": "Rawalpindi",
+      "price": "2800",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 195.42,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 5.06
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:04:05.247Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "cache",
+    "input": {
+      "productName": "Regular Fit Blue Denim Jeans - Men",
+      "category": "Jeans",
+      "month": "Jun",
+      "city": "Rawalpindi",
+      "price": "2800",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 195.42,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 5.06
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:04:23.787Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Regular Fit Blue Denim Jeans - Men",
+      "category": "Jeans",
+      "month": "Jun",
+      "city": "Multan",
+      "price": "2800",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 176.18,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 4.2
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:04:28.229Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Regular Fit Blue Denim Jeans - Men",
+      "category": "Jeans",
+      "month": "Jun",
+      "city": "Peshawar",
+      "price": "2800",
+      "discountPct": "12"
+    },
+    "output": {
+      "predictedSales": 166.72,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 3.76
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:05:23.068Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Leather Casual Sneakers - Black",
+      "category": "Shoes",
+      "month": "Mar",
+      "city": "Peshawar",
+      "price": "4200",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 223.94,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 6.44
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:05:28.305Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Leather Casual Sneakers - Black",
+      "category": "Shoes",
+      "month": "Mar",
+      "city": "Multan",
+      "price": "4200",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 236.7,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 7.13
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:05:32.680Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Leather Casual Sneakers - Black",
+      "category": "Shoes",
+      "month": "Mar",
+      "city": "Rawalpindi",
+      "price": "4200",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 260.88,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 8.43
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:05:37.165Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Leather Casual Sneakers - Black",
+      "category": "Shoes",
+      "month": "Mar",
+      "city": "Islamabad",
+      "price": "4200",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 284.74,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 9.8
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:05:41.337Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Leather Casual Sneakers - Black",
+      "category": "Shoes",
+      "month": "Mar",
+      "city": "Lahore",
+      "price": "4200",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 320.04,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 11.94
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:05:45.576Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Leather Casual Sneakers - Black",
+      "category": "Shoes",
+      "month": "Mar",
+      "city": "Karachi",
+      "price": "4200",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 331.65,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 12.61
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:06:34.289Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "cache",
+    "input": {
+      "productName": "Leather Casual Sneakers - Black",
+      "category": "Shoes",
+      "month": "Mar",
+      "city": "Peshawar",
+      "price": "4200",
+      "discountPct": "15"
+    },
+    "output": {
+      "predictedSales": 223.94,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 6.44
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:07:49.060Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Athletic Shorts - Navy",
+      "category": "Shorts",
+      "month": "Jul",
+      "city": "Peshawar",
+      "price": "1200",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 424,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 18.29
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:07:58.185Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Athletic Shorts - Navy",
+      "category": "Shorts",
+      "month": "Jul",
+      "city": "Peshawar",
+      "price": "1200",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 435.23,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 18.97
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:08:03.727Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Athletic Shorts - Navy",
+      "category": "Shorts",
+      "month": "Jul",
+      "city": "Peshawar",
+      "price": "1200",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 447.15,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 19.69
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:09:02.680Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "0"
+    },
+    "output": {
+      "predictedSales": 205.2,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 5.54
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:23:29.851Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "10"
+    },
+    "output": {
+      "predictedSales": 310.02,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 11.34
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:27:44.654Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "cache",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "10"
+    },
+    "output": {
+      "predictedSales": 310.02,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 11.34
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:30:58.180Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "0"
+    },
+    "output": {
+      "predictedSales": 205.2,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 5.54
+    }
+  },
+  {
+    "createdAt": "2026-05-10T15:44:31.601Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Viral Drop — Summer Karachi",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "300",
+      "discountPct": "40"
+    },
+    "output": {
+      "predictedSales": 3095.87,
+      "salesPotentialCategory": "High Potential",
+      "salesPotentialScore": 81.86
+    }
+  },
+  {
+    "createdAt": "2026-05-10T17:09:47.991Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "2000",
+      "discountPct": "10"
+    },
+    "output": {
+      "predictedSales": 310.02,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 11.34
+    }
+  },
+  {
+    "createdAt": "2026-05-10T17:20:49.644Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "Cotton Summer Tee",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Rawalpindi",
+      "price": "2000",
+      "discountPct": "10"
+    },
+    "output": {
+      "predictedSales": 246.73,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 7.66
+    }
+  },
+  {
+    "createdAt": "2026-05-10T17:30:32.645Z",
+    "userId": 6,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "sneakers",
+      "category": "Shoes",
+      "month": "Jun",
+      "city": "Multan",
+      "price": "3000",
+      "discountPct": "10"
+    },
+    "output": {
+      "predictedSales": 281,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 9.62
+    }
+  },
+  {
+    "createdAt": "2026-07-16T10:03:28.986Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1000",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 945.91,
+      "salesPotentialCategory": "Low-Medium Potential",
+      "salesPotentialScore": 45.35
+    }
+  },
+  {
+    "createdAt": "2026-07-16T10:32:31.249Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1000",
+      "discountPct": "3"
+    },
+    "output": {
+      "predictedSales": 775.67,
+      "salesPotentialCategory": "Low-Medium Potential",
+      "salesPotentialScore": 37.96
+    }
+  },
+  {
+    "createdAt": "2026-07-16T10:33:50.564Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1000",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 945.91,
+      "salesPotentialCategory": "Low-Medium Potential",
+      "salesPotentialScore": 45.35
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:01:35.968Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "1000",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 1497.13,
+      "salesPotentialCategory": "Medium Potential",
+      "salesPotentialScore": 61.74
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:05:46.062Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "250",
+      "discountPct": "4"
+    },
+    "output": {
+      "predictedSales": 3002.94,
+      "salesPotentialCategory": "High Potential",
+      "salesPotentialScore": 81.12
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:06:49.372Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "835",
+      "discountPct": "4"
+    },
+    "output": {
+      "predictedSales": 1634.62,
+      "salesPotentialCategory": "Medium Potential",
+      "salesPotentialScore": 64.64
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:08:20.673Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "cache",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "835",
+      "discountPct": "4"
+    },
+    "output": {
+      "predictedSales": 1634.62,
+      "salesPotentialCategory": "Medium Potential",
+      "salesPotentialScore": 64.64
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:08:57.807Z",
+    "userId": 1,
+    "role": "admin",
+    "source": "fresh",
+    "input": {
+      "productName": "socks",
+      "category": "Socks",
+      "month": "Jun",
+      "city": "Islamabad",
+      "price": "250",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 4861.54,
+      "salesPotentialCategory": "High Potential",
+      "salesPotentialScore": 90.31
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:12:32.802Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "T shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "250",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 3788.29,
+      "salesPotentialCategory": "High Potential",
+      "salesPotentialScore": 86.01
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:17:45.762Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "shoes",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "245",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 3836.71,
+      "salesPotentialCategory": "High Potential",
+      "salesPotentialScore": 86.21
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:18:15.226Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "T-Shirt",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "100000",
+      "discountPct": "8"
+    },
+    "output": {
+      "predictedSales": 1.6,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:24:49.982Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "shoes",
+      "category": "Shoes",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "100000",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 62.27,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0.7
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:25:14.621Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "shoes",
+      "category": "Shoes",
+      "month": "Jun",
+      "city": "Lahore",
+      "price": "100000",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 59.39,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0.6
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:27:38.455Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "shoes",
+      "category": "Shoes",
+      "month": "Jun",
+      "city": "Lahore",
+      "price": "499998",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 59.39,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0.6
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:27:49.130Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "shoes",
+      "category": "Shoes",
+      "month": "Jun",
+      "city": "Rawalpindi",
+      "price": "499998",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 54.7,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0.5
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:27:58.413Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "shoes",
+      "category": "Shoes",
+      "month": "Jun",
+      "city": "Peshawar",
+      "price": "499998",
+      "discountPct": "30"
+    },
+    "output": {
+      "predictedSales": 46.76,
+      "salesPotentialCategory": "Low Potential",
+      "salesPotentialScore": 0.4
+    }
+  },
+  {
+    "createdAt": "2026-07-16T11:34:40.327Z",
+    "userId": 2,
+    "role": "user",
+    "source": "fresh",
+    "input": {
+      "productName": "T-shirts",
+      "category": "T-Shirt",
+      "month": "Jun",
+      "city": "Karachi",
+      "price": "55",
+      "discountPct": "60"
+    },
+    "output": {
+      "predictedSales": 14745.23,
+      "salesPotentialCategory": "High Potential",
+      "salesPotentialScore": 99
+    }
+  }
+]

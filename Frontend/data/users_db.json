@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "email": "admin@example.com",
+    "contact_number": "+923000000000",
+    "password": "$2b$10$FBX9LduJeCvp8hapXunbseNXvOqCGo3JhRpjRRZcUc/279EV.t0vm",
+    "name": "Admin User",
+    "role": "admin",
+    "created_at": "2026-07-16T10:00:24.468Z",
+    "updated_at": "2026-07-16T10:00:24.468Z"
+  },
+  {
+    "id": 2,
+    "email": "malikwork413@gmail.com",
+    "contact_number": "+92539720159",
+    "password": "$2b$10$KYSqAduhus6boywGi8hqte2DrLw9l54uPDL3fhowKfdj7Aeh3EDc2",
+    "name": "malik work",
+    "role": "user",
+    "created_at": "2026-07-16T11:11:43.639Z",
+    "updated_at": "2026-07-16T11:11:43.639Z"
+  }
+]

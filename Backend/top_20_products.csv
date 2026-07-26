@@ -1,0 +1,21 @@
+Product_Name,Category,Gender,Color,Sleeve_Type,Material,City,Price,Discount_Pct,Is_Combo,Sales,Predicted_Future_Sales,Sales_Potential_Score,Sales_Potential_Category,Growth_Potential,Growth_Percentage
+Premium Cotton Black Socks,Socks,Female,Black,Not Specified,Cotton,Karachi,80.0,62.3,1,31089,24517.62,100.0,High Potential,-6571.380000000001,-21.13731544919425
+Grey Woolen Winter Socks,Socks,Female,Grey,Not Specified,Cotton,Karachi,115.61,65.0,1,15837,23463.61,99.99980000239998,High Potential,7626.610000000001,48.15691103112963
+Ankle Blue Socks Cotton,Socks,Male,Blue,Not Specified,Cotton,Lahore,80.0,62.3,1,15889,23243.36,99.99960000479994,High Potential,7354.360000000001,46.28585814085216
+White Woolen Winter Socks,Socks,Female,White,Not Specified,Cotton,Karachi,80.0,61.4,1,18595,21955.1,99.99940000719991,High Potential,3360.0999999999985,18.069911266469475
+Blue Thermal Socks for Women,Socks,Female,Blue,Not Specified,Nylon,Lahore,80.0,62.8,1,33704,21756.56,99.99920000959989,High Potential,-11947.439999999999,-35.44813671967719
+No-Show Navy Socks - Cotton,Socks,Unisex,Navy,Not Specified,Cotton,Karachi,95.12,62.1,1,49509,21644.18,99.99900001199987,High Potential,-27864.82,-56.28233250520107
+Black Thermal Socks for Unisex,Socks,Unisex,Black,Not Specified,Cotton,Lahore,117.35,62.4,1,22159,21392.27,99.99880001439982,High Potential,-766.7299999999996,-3.4601290671961706
+Grey Thermal Socks for Unisex,Socks,Unisex,Grey,Not Specified,Cotton,Lahore,80.0,64.8,1,27320,21218.65,99.9986000167998,High Potential,-6101.3499999999985,-22.33290629575402
+Junaid Jamshed Sports Socks - White,Socks,Unisex,White,Not Specified,Cotton,Karachi,113.7,64.6,0,25625,21150.52,99.99840001919978,High Potential,-4474.48,-17.46138536585366
+Ankle Multicolor Socks Cotton,Socks,Male,Multicolor,Not Specified,Cotton,Karachi,80.0,61.7,1,13120,20926.32,99.99820002159974,High Potential,7806.32,59.49939024390244
+Brown Thermal Socks for Women,Socks,Female,Brown,Not Specified,Wool,Karachi,80.0,38.5,1,32115,20751.24,99.99800002399971,High Potential,-11363.759999999998,-35.38458664175618
+No-Show Black Socks - Cotton,Socks,Unisex,Black,Not Specified,Cotton,Karachi,99.16,61.0,1,10030,20449.71,99.99780002639969,High Potential,10419.71,103.88544366899302
+Athletic Cotton Socks White Pack,Socks,Unisex,White,Not Specified,Cotton,Karachi,99.79,59.7,1,15779,20320.79,99.99760002879965,High Potential,4541.790000000001,28.783763229608976
+White Cotton Socks - Pack of 3,Socks,Unisex,White,Not Specified,Cotton,Karachi,93.63,61.1,1,16816,20233.57,99.99740003119962,High Potential,3417.5699999999997,20.323323025689817
+Grey Thermal Socks for Men,Socks,Male,Grey,Not Specified,Nylon,Karachi,80.0,61.7,1,9548,20195.42,99.9972000335996,High Potential,10647.419999999998,111.51466275659823
+Sana Safinaz Sports Socks - White,Socks,Female,White,Not Specified,Cotton,Karachi,80.0,55.7,1,15410,20100.63,99.99680003839954,High Potential,4690.630000000001,30.438870863075927
+Ankle Grey Socks Wool,Socks,Female,Grey,Not Specified,Wool,Karachi,93.41,39.1,1,40870,19892.01,99.9966000407995,High Potential,-20977.99,-51.32857841937852
+Multicolor Nylon Socks - Pack of 3,Socks,Female,Multicolor,Not Specified,Nylon,Lahore,80.81,58.0,1,16215,19879.38,99.99640004319949,High Potential,3664.380000000001,22.598704902867723
+Black Thermal Socks for Women,Socks,Female,Black,Not Specified,Cotton,Sialkot,83.71,57.5,1,8989,19863.14,99.99620004559945,High Potential,10874.14,120.97163199466013
+Black Thermal Socks for Men,Socks,Male,Black,Not Specified,Spandex,Lahore,93.41,62.5,1,25049,19707.41,99.99600004799942,High Potential,-5341.59,-21.324563854844506

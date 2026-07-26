@@ -1,0 +1,29 @@
+[
+  {
+    "id": "baseline",
+    "name": "Daraz E-Commerce Baseline Dataset (500k)",
+    "fileName": "daraz_multicategory_pakistan_500k.csv",
+    "filePath": "daraz_multicategory_pakistan_500k.csv",
+    "rows": 500006,
+    "isActive": true,
+    "uploadedAt": "2026-07-16T12:18:35.619Z"
+  },
+  {
+    "id": "1f59b2eb4959405e9de99d63d3645448",
+    "name": "daraz_multicategory_pakistan_500k.csv",
+    "fileName": "daraz_multicategory_pakistan_500k.csv",
+    "filePath": "datasets/upload_1f59b2eb4959405e9de99d63d3645448.csv",
+    "rows": 500006,
+    "isActive": false,
+    "uploadedAt": "2026-07-16T12:24:20.957Z"
+  },
+  {
+    "id": "11db3c8e302544db9e8afb4196cc17d7",
+    "name": "daraz_multicategory_pakistan_500k.csv",
+    "fileName": "daraz_multicategory_pakistan_500k.csv",
+    "filePath": "datasets/upload_11db3c8e302544db9e8afb4196cc17d7.csv",
+    "rows": 500006,
+    "isActive": false,
+    "uploadedAt": "2026-07-16T12:33:21.475Z"
+  }
+]
